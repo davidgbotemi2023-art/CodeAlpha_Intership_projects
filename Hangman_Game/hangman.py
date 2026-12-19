@@ -2,7 +2,7 @@
 import random
 
 guess = 6
-words = ["basic", "python", "coding", "robot", "engine"]
+words = ["basic", "paint", "count", "robot", "every"]
 
 word = random.choice(words)
 i = 0
